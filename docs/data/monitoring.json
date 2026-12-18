@@ -447,6 +447,20 @@
         "M1 offer_03: top-3 offer not applied after 33 days"
       ],
       "status": "ALERT"
+    },
+    {
+      "run_at": "2026-12-18T14:25:12Z",
+      "trigger": "schedule",
+      "tracked": 3,
+      "applications_sent": 0,
+      "response_rate_pct": null,
+      "feasible_offers": 9,
+      "alerts": [
+        "M1 offer_01: top-3 offer not applied after 34 days",
+        "M1 offer_02: top-3 offer not applied after 34 days",
+        "M1 offer_03: top-3 offer not applied after 34 days"
+      ],
+      "status": "ALERT"
     }
   ]
 }
